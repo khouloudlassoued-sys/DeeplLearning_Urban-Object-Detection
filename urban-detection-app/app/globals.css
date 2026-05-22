@@ -1,0 +1,48 @@
+/* =============================================================================
+   app/globals.css
+   =============================================================================
+   Styles globaux de l'application — dark mode, scrollbar, animations.
+   ============================================================================= */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Scrollbar personnalisée pour le thème sombre */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111118;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a3a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a4a;
+}
+
+/* Sélection de texte */
+::selection {
+  background: rgba(59, 130, 246, 0.3);
+  color: #fff;
+}
+
+/* Classe utilitaire pour l'effet shimmer (skeleton loading) */
+@layer utilities {
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      #16161f 0%,
+      #1c1c28 50%,
+      #16161f 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s linear infinite;
+  }
+}
