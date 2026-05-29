@@ -50,3 +50,6 @@ desktop.ini
 # Ultralytics cache
 runs/
 *.pt 
+node_modules/ 
+.next/ 
+venv/ 
