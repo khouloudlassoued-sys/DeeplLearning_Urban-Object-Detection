@@ -53,3 +53,5 @@ runs/
 node_modules/ 
 .next/ 
 venv/ 
+*.pt 
+*.zip 
